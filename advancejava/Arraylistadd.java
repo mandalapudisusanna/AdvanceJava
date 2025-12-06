@@ -1,0 +1,23 @@
+package advancejava;
+import java.util.*;
+public class Arraylistadd {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ArrayList<String>AT=new ArrayList<String>();
+		AT.add("Pen");
+		AT.add("Pencil");
+        AT.add("Book");
+        System.out.print(AT);
+        AT.add("Bag");
+        AT.add("");
+        System.out.println(AT);
+        AT.add("Orange");
+        AT.add("");
+        AT.add(3,"Apple");
+        AT.add("Banana");
+        AT.add("Cherry");
+        AT.add("");
+        System.out.println(AT);
+	}
+}
